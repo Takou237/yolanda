@@ -1,0 +1,14 @@
+vendor/
+node_modules/
+.env
+.env.backup
+.env.production
+database/*.sqlite
+public/storage
+public/build
+public/hot
+storage/logs/*
+storage/framework/cache/*
+storage/framework/sessions/*
+storage/framework/views/*
+*.log

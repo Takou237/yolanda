@@ -1,0 +1,10 @@
+{
+  "description": "Explore Yolanda’s curated worlds of Cameroonian foods, spices, drinks, spirits, and more, with product details and easy ordering for shoppers and businesses.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
